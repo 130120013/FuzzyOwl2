@@ -1,0 +1,4 @@
+(define-fuzzy-logic zadeh)
+(implies class__1 C 0.60000000000000000000)
+(define-primitive-concept C *top* )
+(define-primitive-concept class__1 *top* )

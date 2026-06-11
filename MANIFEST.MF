@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: FuzzyOwl2toFuzzyDL
+Class-Path: ./lib/owlapi-distribution-3.4.5.jar
+

@@ -1,0 +1,264 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/ontologies/myOntologies.owl#"
+     xml:base="http://www.semanticweb.org/ontologies/myOntologies.owl"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:myOntologies="http://www.semanticweb.org/ontologies/myOntologies.owl#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/ontologies/myOntologies.owl">
+        <fuzzyLabel>&lt;fuzzyOwl2 fuzzyType=&quot;ontology&quot;&gt;
+&lt;FuzzyLogic logic=&quot;lukasiewicz&quot; /&gt;
+&lt;/fuzzyOwl2&gt;</fuzzyLabel>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/myOntologies.owl#fuzzyLabel -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/ontologies/myOntologies.owl#fuzzyLabel"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/myOntologies.owl#hasPrice_high -->
+
+
+    <rdfs:Datatype rdf:about="http://www.semanticweb.org/ontologies/myOntologies.owl#hasPrice_high">
+        <fuzzyLabel>&lt;fuzzyOwl2 fuzzyType=&quot;datatype&quot;&gt;
+&lt;Datatype type=&quot;rightshoulder&quot; a=&quot;75.33333333333333&quot; b=&quot;105.66666666666666&quot; /&gt;
+&lt;/fuzzyOwl2&gt;</fuzzyLabel>
+        <owl:equivalentClass>
+            <rdfs:Datatype>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#double">75.33333333333333</xsd:minInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#double">2.147483647E12</xsd:maxInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:intersectionOf>
+            </rdfs:Datatype>
+        </owl:equivalentClass>
+    </rdfs:Datatype>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/myOntologies.owl#hasPrice_low -->
+
+
+    <rdfs:Datatype rdf:about="http://www.semanticweb.org/ontologies/myOntologies.owl#hasPrice_low">
+        <fuzzyLabel>&lt;fuzzyOwl2 fuzzyType=&quot;datatype&quot;&gt;
+&lt;Datatype type=&quot;leftshoulder&quot; a=&quot;45.0&quot; b=&quot;75.33333333333333&quot; /&gt;
+&lt;/fuzzyOwl2&gt;</fuzzyLabel>
+        <owl:equivalentClass>
+            <rdfs:Datatype>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-2.147483647E12</xsd:minInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#double">75.33333333333333</xsd:maxInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:intersectionOf>
+            </rdfs:Datatype>
+        </owl:equivalentClass>
+    </rdfs:Datatype>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/myOntologies.owl#hasPrice_medium -->
+
+
+    <rdfs:Datatype rdf:about="http://www.semanticweb.org/ontologies/myOntologies.owl#hasPrice_medium">
+        <fuzzyLabel>&lt;fuzzyOwl2 fuzzyType=&quot;datatype&quot;&gt;
+&lt;Datatype type=&quot;triangular&quot; a=&quot;45.0&quot; b=&quot;75.33333333333333&quot; c=&quot;105.66666666666666&quot; /&gt;
+&lt;/fuzzyOwl2&gt;</fuzzyLabel>
+        <owl:equivalentClass>
+            <rdfs:Datatype>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#double">45.0</xsd:minInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#double">105.66666666666666</xsd:maxInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:intersectionOf>
+            </rdfs:Datatype>
+        </owl:equivalentClass>
+    </rdfs:Datatype>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/myOntologies.owl#hasPrice -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ontologies/myOntologies.owl#hasPrice">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/myOntologies.owl#Bed_and_Breakfast -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/myOntologies.owl#Bed_and_Breakfast"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/myOntologies.owl#Good_Hotel -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/myOntologies.owl#Good_Hotel"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/myOntologies.owl#Hostel -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/myOntologies.owl#Hostel">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/myOntologies.owl#Good_Hotel"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/myOntologies.owl#Hotel_4_Stars -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/myOntologies.owl#Hotel_4_Stars"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/myOntologies.owl#Site_Near_Town_Hall -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/myOntologies.owl#Site_Near_Town_Hall"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <owl:Axiom>
+        <owl:annotatedSource>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/myOntologies.owl#Bed_and_Breakfast"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/myOntologies.owl#hasPrice"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/myOntologies.owl#hasPrice_high"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+                <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/myOntologies.owl#Good_Hotel"/>
+            </owl:Class>
+        </owl:annotatedSource>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/ontologies/myOntologies.owl#Good_Hotel"/>
+        <fuzzyLabel>&lt;fuzzyOwl2 fuzzyType=&quot;axiom&quot;&gt;
+&lt;Degree value=&quot;0.8999999999999998&quot; /&gt;
+&lt;/fuzzyOwl2&gt;</fuzzyLabel>
+    </owl:Axiom>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/myOntologies.owl#Hotel_4_Stars"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/myOntologies.owl#Site_Near_Town_Hall"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/myOntologies.owl#hasPrice"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/myOntologies.owl#hasPrice_high"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/myOntologies.owl#Good_Hotel"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.1.3) https://github.com/owlcs/owlapi/ -->
+
+

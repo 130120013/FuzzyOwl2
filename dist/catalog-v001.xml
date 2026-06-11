@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <group id="Folder Repository, directory=, recursive=true, Auto-Update=true, version=2" prefer="public" xml:base="">
+        <uri id="Automatically generated entry, Timestamp=1547040296116" name="http://krono.act.uji.es/Links/ontologies/wine.owl" uri="food-wine.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1547040296116" name="http://purl.org/obo/owl/fma2_obo" uri="FMA.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1547040296116" name="http://sisinflab.poliba.it/semanticweb/ontologies/designpatterns" uri="Pattern_con_NFRs.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1547040296116" name="http://www.semanticweb.org/ontologies/2010/4/Ontology1274197235484.owl" uri="matchmaking.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1547040296116" name="http://www.semanticweb.org/ontologies/2013/3/untitled-ontology-141" uri="iris.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1547040296116" name="duplicate:http://www.semanticweb.org/ontologies/myOntologies.owl" uri="test.bug.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1547040296116" name="duplicate:http://www.semanticweb.org/ontologies/myOntologies.owl" uri="gci.Foil.Hotel2.25052018.txt.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1547040296116" name="duplicate:http://www.semanticweb.org/ontologies/myOntologies.owl" uri="test.1.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1547040296116" name="duplicate:http://www.semanticweb.org/ontologies/myOntologies.owl" uri="test.new.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1547040296116" name="duplicate:http://www.semanticweb.org/ontologies/myOntologies.owl" uri="test.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1547040296116" name="duplicate:http://www.semanticweb.org/straccia/ontologies/2017/11/untitled-ontology-275" uri="mytest.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1547040296116" name="duplicate:http://www.semanticweb.org/straccia/ontologies/2017/11/untitled-ontology-275" uri="mytestRDF.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1547040296116" name="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine" uri="FuzzyWine.1.0.owl"/>
+    </group>
+</catalog>

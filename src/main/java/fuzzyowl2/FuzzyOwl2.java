@@ -8,6 +8,7 @@ import org.semanticweb.owlapi.apibinding.*;
 import org.semanticweb.owlapi.model.*;
 import org.semanticweb.owlapi.util.*;
 import org.semanticweb.owlapi.vocab.*;
+
 //import org.semanticweb.owlapi.model.OWLOntologyID;
 
 
@@ -380,6 +381,18 @@ public class FuzzyOwl2
 		}
 	}
 
+	private Set<OWLAnnotation> getAnnotations(OWLOntology o, OWLDatatype dt, OWLAnnotationProperty l)
+	{
+		Set<OWLAnnotation> annotations = new HashSet<OWLAnnotation>() ;
+		for (OWLAnnotationAssertionAxiom ax : ontology.getAnnotationAssertionAxioms(dt.getIRI())) {
+			if (ax.getProperty().equals(l)) {
+				OWLAnnotation annotation = ax.getAnnotation();
+				annotations.add(annotation);
+			}
+		}
+
+		return annotations;
+	}
 
 	/**
 	 * Write fuzzy datatypes and modifiers definitions, defined with OWL 2 concept annotations.
@@ -399,7 +412,7 @@ public class FuzzyOwl2
 				if (ent.isOWLDatatype())
 				{
 					OWLDatatype dt = ent.asOWLDatatype();
-					Set<OWLAnnotation> annotations = dt.getAnnotations(o, label);
+					Set<OWLAnnotation> annotations = getAnnotations(o, dt, label);
 					if (annotations != null)
 					{
 						if (annotations.size() > 1)

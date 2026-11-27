@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin>
+    <extension id="FuzzyOwl2EditorView"
+               point="org.protege.editor.core.application.ViewComponent">
+        <label value="Fuzzy OWL 2 Editor"/>
+        <class value="fuzzyowl2.protege.FuzzyOwl2ViewComponent"/>
+        <category value="@org.protege.ontologycategory"/>
+    </extension>
+</plugin>
